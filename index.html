@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
-<meta name="apple-mobile-web-app-title" content="T2 Luzern"/>
+<meta name="apple-mobile-web-app-title" content="T1 Aarau"/>
 <meta name="theme-color" content="#050508"/>
-<title>T2 Luzern</title>
+<title>T1 Aarau</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@700;900&display=swap" rel="stylesheet"/>
@@ -23,24 +23,14 @@
   --rad:12px; --radL:16px;
   --st:env(safe-area-inset-top,0px); --sb:env(safe-area-inset-bottom,0px);
 }
-
-/* ── RESET ── */
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;background:var(--bg);color:var(--txt);font-family:'Space Grotesk',sans-serif;overscroll-behavior:none;-webkit-font-smoothing:antialiased}
-/* FIX DOUBLE TAP ZOOM — touch-action sur tous les éléments interactifs */
-button{border:none;cursor:pointer;font-family:inherit;touch-action:manipulation;}
-input,textarea{font-family:inherit;touch-action:manipulation;}
-a{touch-action:manipulation;}
-
+button{border:none;cursor:pointer;font-family:inherit;touch-action:manipulation}
+input,textarea{font-family:inherit;touch-action:manipulation}
 #wrap{height:100%;display:flex;flex-direction:column;max-width:520px;margin:0 auto}
 
-/* ── HEADER ── */
-.hdr{
-  padding:calc(var(--st)+12px) 16px 12px;
-  background:var(--bg);border-bottom:1px solid var(--rim);
-  display:flex;align-items:center;justify-content:space-between;
-  position:sticky;top:0;z-index:50;
-}
+/* HEADER */
+.hdr{padding:calc(var(--st)+12px) 16px 12px;background:var(--bg);border-bottom:1px solid var(--rim);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
 .logo{font-family:'Unbounded',sans-serif;font-size:18px;font-weight:900;letter-spacing:-.3px}
 .logo b{color:var(--g)}
 .hdr-pills{display:flex;gap:6px}
@@ -48,30 +38,20 @@ a{touch-action:manipulation;}
 .xpill-g{background:var(--g1);color:var(--g);border-color:var(--g2)}
 .xpill-a{background:var(--a1);color:var(--a);border-color:var(--a2)}
 
-/* ── TABS ── */
+/* TABS */
 .nav{display:flex;background:var(--bg);border-bottom:1px solid var(--rim);padding:8px 12px;gap:5px}
-.ntab{
-  flex:1;height:38px;border-radius:10px;border:1px solid var(--rim2);
-  background:var(--s1);color:var(--sub);
-  font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;
-  text-transform:uppercase;letter-spacing:.8px;transition:all .14s;
-}
+.ntab{flex:1;height:38px;border-radius:10px;border:1px solid var(--rim2);background:var(--s1);color:var(--sub);font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;transition:all .14s}
 .ntab.on{background:var(--g1);border-color:var(--g2);color:var(--g)}
 
-/* ── SCREENS ── */
+/* SCREENS */
 .pg{display:none;flex:1;overflow-y:auto;padding:14px 12px;padding-bottom:calc(var(--sb)+28px)}
 .pg.on{display:block}
 .slbl{font-size:9px;letter-spacing:3px;color:var(--sub);text-transform:uppercase;margin:18px 0 8px}
 .slbl:first-child{margin-top:0}
 .empty-msg{text-align:center;color:var(--sub);padding:50px 20px;font-size:13px;line-height:2}
 
-/* ── BUTTONS ── */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:7px;
-  height:52px;padding:0 20px;border-radius:var(--rad);
-  font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700;
-  letter-spacing:.2px;transition:all .12s;white-space:nowrap;border:1px solid transparent;
-}
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:52px;padding:0 20px;border-radius:var(--rad);font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700;letter-spacing:.2px;transition:all .12s;white-space:nowrap;border:1px solid transparent}
 .btn:active{transform:scale(.93)}
 .btn-g{background:var(--g);color:#000;border-color:var(--g)}
 .btn-s{background:var(--s2);color:var(--txt);border-color:var(--rim2)}
@@ -80,65 +60,34 @@ a{touch-action:manipulation;}
 .btn-w{width:100%;display:flex}
 .brow{display:flex;gap:8px;margin-bottom:8px}
 
-/* ── PARSE ── */
-.paste-area{
-  width:100%;min-height:148px;background:var(--s1);border:1px solid var(--rim2);
-  border-radius:var(--radL);color:var(--txt);font-size:14px;padding:16px;
-  outline:none;resize:none;line-height:1.7;transition:border-color .2s;
-}
+/* PARSE */
+.paste-area{width:100%;min-height:148px;background:var(--s1);border:1px solid var(--rim2);border-radius:var(--radL);color:var(--txt);font-size:14px;padding:16px;outline:none;resize:none;line-height:1.7;transition:border-color .2s}
 .paste-area:focus{border-color:var(--g2)}
 .paste-area::placeholder{color:var(--sub2)}
-
-.detect-box{
-  display:none;background:var(--g1);border:1px solid var(--g2);
-  border-radius:var(--rad);padding:14px 16px;margin-top:10px;
-}
+.detect-box{display:none;background:var(--g1);border:1px solid var(--g2);border-radius:var(--rad);padding:14px 16px;margin-top:10px}
 .detect-box.show{display:block}
 .detect-title{font-size:9px;color:var(--g);letter-spacing:3px;text-transform:uppercase;margin-bottom:9px}
 .detect-tags{display:flex;flex-wrap:wrap;gap:6px}
-.dtag{
-  background:var(--g);color:#000;border-radius:8px;
-  padding:5px 12px;font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700;
-}
-
+.dtag{background:var(--g);color:#000;border-radius:8px;padding:5px 12px;font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700}
 .madd-row{display:flex;gap:8px;margin-top:8px}
-.num-in{
-  width:80px;height:52px;background:var(--s1);border:1px solid var(--rim2);
-  border-radius:var(--rad);color:var(--txt);font-size:22px;font-weight:700;
-  text-align:center;outline:none;transition:border-color .2s;
-}
+.num-in{width:80px;height:52px;background:var(--s1);border:1px solid var(--rim2);border-radius:var(--rad);color:var(--txt);font-size:22px;font-weight:700;text-align:center;outline:none;transition:border-color .2s}
 .num-in:focus{border-color:var(--g2)}
-
 .sgrid{display:none;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px}
 .sgrid.open{display:grid}
-.sg{
-  aspect-ratio:1;border-radius:9px;border:1px solid var(--rim2);
-  background:var(--s1);color:var(--sub);
-  font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;
-  transition:all .12s;display:flex;align-items:center;justify-content:center;
-}
+.sg{aspect-ratio:1;border-radius:9px;border:1px solid var(--rim2);background:var(--s1);color:var(--sub);font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;transition:all .12s;display:flex;align-items:center;justify-content:center}
 .sg:active{transform:scale(.83)}
 .sg.on{background:var(--g1);border-color:var(--g);color:var(--g)}
 
-/* ── ROUTE CARDS ── */
+/* ROUTE CARDS */
 .rcards{display:flex;flex-direction:column;gap:8px}
-.rcard{
-  background:var(--s1);border:1px solid var(--rim2);
-  border-radius:var(--radL);overflow:hidden;transition:border-color .2s;
-}
+.rcard{background:var(--s1);border:1px solid var(--rim2);border-radius:var(--radL);overflow:hidden;transition:border-color .2s}
 .rcard.is-cur{border-color:var(--g)}
 .rcard.is-kp{border-color:var(--r)}
 .rcard.is-gp{border-color:var(--a)}
-.rcard.is-done{opacity:.28;pointer-events:none}
-
+.rcard.is-done{opacity:.35}
+.rcard.is-done .ep,.rcard.is-done .rc-gps,.rcard.is-done .rc-info,.rcard.is-done .rc-stags{pointer-events:none}
 .rc-top{display:flex;align-items:stretch;min-height:72px}
-
-/* Numéro = bouton GPS direct */
-.rc-gps{
-  width:62px;display:flex;flex-direction:column;align-items:center;
-  justify-content:center;background:var(--g1);flex-shrink:0;
-  border:none;transition:all .13s;gap:3px;padding:8px 0;
-}
+.rc-gps{width:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--g1);flex-shrink:0;cursor:pointer;border:none;transition:all .13s;gap:3px;padding:8px 0}
 .rc-gps:active{background:var(--g);transform:scale(.95)}
 .rc-gps-num{font-family:'Unbounded',sans-serif;font-size:24px;font-weight:900;color:var(--g);line-height:1}
 .rc-gps-ico{font-size:14px;opacity:.65}
@@ -146,123 +95,58 @@ a{touch-action:manipulation;}
 .rcard.is-done .rc-gps-num{color:var(--sub)}
 .rcard.is-kp .rc-gps{background:var(--r1)}
 .rcard.is-kp .rc-gps-num{color:var(--r)}
-
 .rc-info{flex:1;padding:10px 12px;min-width:0;cursor:pointer;display:flex;flex-direction:column;justify-content:center}
 .rc-name{font-size:12px;font-weight:700;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:2px}
 .rc-addr{font-size:9px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:3px}
 .rc-note{font-size:9px;color:var(--a);line-height:1.4}
-
 .rc-right{display:flex;align-items:center;gap:6px;padding:0 10px;flex-shrink:0}
-
-.stbadge{
-  font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700;
-  padding:5px 9px;border-radius:8px;min-width:44px;text-align:center;
-  border:1px solid;white-space:nowrap;
-}
+.stbadge{font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700;padding:5px 9px;border-radius:8px;min-width:44px;text-align:center;border:1px solid;white-space:nowrap}
 .st-ok{background:var(--g1);color:var(--g);border-color:var(--g2)}
 .st-z{background:var(--s2);color:var(--sub);border-color:var(--rim2)}
 .st-kp{background:var(--r1);color:var(--r);border-color:var(--r2)}
 .st-gp{background:var(--a1);color:var(--a);border-color:var(--a2)}
-
-.dring{
-  width:32px;height:32px;border-radius:50%;border:2px solid var(--rim2);
-  cursor:pointer;display:flex;align-items:center;justify-content:center;
-  transition:all .14s;flex-shrink:0;
-}
+.dring{width:32px;height:32px;border-radius:50%;border:2px solid var(--rim2);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .14s;flex-shrink:0}
 .dring.on{background:var(--g);border-color:var(--g)}
 .dring.on::after{content:'✓';color:#000;font-size:15px;font-weight:900}
-
-/* Entry panel */
-.rc-entry{
-  border-top:1px solid var(--rim);padding:12px;
-  display:none;flex-wrap:wrap;gap:8px;align-items:center;
-}
+.rc-entry{border-top:1px solid var(--rim);padding:12px;display:none;flex-wrap:wrap;gap:8px;align-items:center}
 .rc-entry.open{display:flex}
-
-.gps-row-btn{
-  width:100%;height:46px;border-radius:10px;
-  background:var(--g1);color:var(--g);border:1px solid var(--g2);
-  font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700;
-  display:flex;align-items:center;justify-content:center;gap:8px;transition:all .12s;
-}
+.gps-row-btn{width:100%;height:46px;border-radius:10px;background:var(--g1);color:var(--g);border:1px solid var(--g2);font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;transition:all .12s}
 .gps-row-btn:active{background:var(--g);color:#000;transform:scale(.97)}
-
-/* Counter — gros boutons pour éviter zoom */
 .ctr{display:flex;align-items:center;gap:9px}
-.cbtn{
-  width:56px;height:56px;border-radius:14px;border:1px solid var(--rim2);
-  background:var(--bg);color:var(--txt);
-  font-family:'Unbounded',sans-serif;font-size:30px;font-weight:700;
-  display:flex;align-items:center;justify-content:center;transition:all .11s;
-}
+.cbtn{width:52px;height:52px;border-radius:12px;border:1px solid var(--rim2);background:var(--bg);color:var(--txt);font-family:'Unbounded',sans-serif;font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center;transition:all .11s}
 .cbtn:active{transform:scale(.82);background:var(--s2)}
-.cval{
-  font-family:'Unbounded',sans-serif;font-size:42px;font-weight:900;
-  color:var(--g);min-width:52px;text-align:center;line-height:1;
-}
+.cval{font-family:'Unbounded',sans-serif;font-size:40px;font-weight:900;color:var(--g);min-width:50px;text-align:center;line-height:1}
 .cval.z{color:var(--sub)}
-
 .sp-row{display:flex;gap:7px;margin-left:auto}
-.spbtn{
-  height:56px;padding:0 16px;border-radius:14px;
-  font-family:'Unbounded',sans-serif;font-size:16px;font-weight:700;
-  border:1px solid;transition:all .12s;letter-spacing:.5px;
-}
+.spbtn{height:52px;padding:0 15px;border-radius:12px;font-family:'Unbounded',sans-serif;font-size:16px;font-weight:700;border:1px solid;transition:all .12s;letter-spacing:.5px}
 .spbtn:active{transform:scale(.87)}
 .sp-gp{background:var(--a1);color:var(--a);border-color:var(--a2)}
 .sp-gp.lit{background:var(--a);color:#000;border-color:var(--a)}
 .sp-kp{background:var(--r1);color:var(--r);border-color:var(--r2)}
 .sp-kp.lit{background:var(--r);color:#fff;border-color:var(--r)}
-
 .gp-tags{display:flex;flex-wrap:wrap;gap:5px;width:100%}
-.gptag{
-  background:var(--a1);color:var(--a);border:1px solid var(--a2);
-  border-radius:7px;padding:4px 10px;font-size:11px;font-weight:700;
-  display:inline-flex;align-items:center;gap:4px;cursor:pointer;
-}
+.gptag{background:var(--a1);color:var(--a);border:1px solid var(--a2);border-radius:7px;padding:4px 10px;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:4px;cursor:pointer}
 .gptag::after{content:'×';font-size:15px;opacity:.6}
 
-/* ── MAP ROW ── */
+/* MAP ROW */
 .map-row{display:flex;gap:8px;margin-bottom:12px}
 
-/* Bannière "Tournée terminée" */
-.tour-done-banner{
-  background:var(--g1);border:1px solid var(--g2);border-radius:var(--radL);
-  padding:16px 18px;margin-bottom:14px;
-  display:none;align-items:center;justify-content:space-between;gap:12px;
-}
-.tour-done-banner.show{display:flex}
-.tdb-txt{font-size:13px;font-weight:700;color:var(--g)}
-.tdb-sub{font-size:10px;color:var(--sub);margin-top:2px}
-
-/* ── SUMMARY ── */
-.sum-hero{
-  background:var(--g1);border:1px solid var(--g2);border-radius:var(--radL);
-  padding:24px;text-align:center;margin-bottom:14px;
-}
+/* SUMMARY */
+.sum-hero{background:var(--g1);border:1px solid var(--g2);border-radius:var(--radL);padding:24px;text-align:center;margin-bottom:14px}
 .sum-num{font-family:'Unbounded',sans-serif;font-size:76px;font-weight:900;color:var(--g);line-height:1}
 .sum-lbl{font-size:10px;color:var(--sub);letter-spacing:3px;text-transform:uppercase;margin-top:5px}
-
-.wa-preview{
-  background:var(--s1);border:1px solid var(--rim2);border-radius:var(--rad);
-  padding:16px 18px;margin-bottom:12px;
-  font-family:'Space Grotesk',sans-serif;font-size:16px;line-height:2.1;
-}
+.wa-preview{background:var(--s1);border:1px solid var(--rim2);border-radius:var(--rad);padding:16px 18px;margin-bottom:12px;font-family:'Space Grotesk',sans-serif;font-size:16px;line-height:2.1}
 .wa-n{color:var(--g);font-weight:700}
 .wa-g{color:var(--a);font-weight:700}
 .wa-k{color:var(--r);font-weight:700}
-
 .det-list{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
-.det-row{
-  display:flex;align-items:center;
-  padding:11px 14px;background:var(--s1);border:1px solid var(--rim);border-radius:11px;
-}
+.det-row{display:flex;align-items:center;padding:11px 14px;background:var(--s1);border:1px solid var(--rim);border-radius:11px}
 .dr-id{font-family:'Unbounded',sans-serif;font-size:22px;font-weight:900;color:var(--g);min-width:40px}
 .dr-name{flex:1;font-size:10px;padding:0 10px;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dr-val{font-family:'Unbounded',sans-serif;font-size:20px;font-weight:700}
 .dv-g{color:var(--g)}.dv-k{color:var(--r)}.dv-a{color:var(--a)}
 
-/* ── HISTORY ── */
+/* HISTORY */
 .hcard{background:var(--s1);border:1px solid var(--rim2);border-radius:var(--radL);padding:14px;margin-bottom:8px}
 .hcard-date{font-size:9px;color:var(--sub);margin-bottom:8px;letter-spacing:1px}
 .hcard-stats{display:flex;gap:18px;margin-bottom:8px}
@@ -270,35 +154,19 @@ a{touch-action:manipulation;}
 .hstat b{font-family:'Unbounded',sans-serif;font-size:18px;font-weight:900;color:var(--g)}
 .hcard-wa{font-size:11px;color:var(--sub);line-height:1.8;font-family:monospace}
 
-/* ── MODAL ── */
+/* MODAL */
 .mbg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.84);z-index:60;align-items:flex-end;justify-content:center}
 .mbg.open{display:flex}
-.modal{
-  background:var(--s1);border:1px solid var(--rim2);
-  border-radius:22px 22px 0 0;
-  padding:22px 16px calc(var(--sb)+24px);
-  width:100%;max-width:520px;
-}
+.modal{background:var(--s1);border:1px solid var(--rim2);border-radius:22px 22px 0 0;padding:22px 16px calc(var(--sb)+24px);width:100%;max-width:520px}
 .mo-num{font-family:'Unbounded',sans-serif;font-size:42px;font-weight:900;color:var(--g);margin-bottom:3px}
 .mo-name{font-size:14px;font-weight:700;color:var(--txt);margin-bottom:2px}
 .mo-addr{font-size:11px;color:var(--sub);margin-bottom:13px}
-.mo-note{
-  font-size:12px;color:var(--a);line-height:1.65;
-  padding:13px;background:var(--a1);border-radius:10px;
-  border:1px solid var(--a2);margin-bottom:14px;
-}
+.mo-note{font-size:12px;color:var(--a);line-height:1.65;padding:13px;background:var(--a1);border-radius:10px;border:1px solid var(--a2);margin-bottom:14px}
+.mo-note:empty{display:none}
 
-/* ── TOAST ── */
-.toast{
-  position:fixed;bottom:calc(var(--sb)+20px);left:50%;
-  transform:translateX(-50%) translateY(80px);
-  background:var(--g);color:#000;padding:12px 26px;
-  border-radius:40px;font-size:13px;font-weight:700;
-  z-index:100;transition:transform .3s cubic-bezier(.34,1.56,.64,1);
-  white-space:nowrap;pointer-events:none;
-}
+/* TOAST */
+.toast{position:fixed;bottom:calc(var(--sb)+20px);left:50%;transform:translateX(-50%) translateY(80px);background:var(--g);color:#000;padding:12px 26px;border-radius:40px;font-size:13px;font-weight:700;z-index:100;transition:transform .3s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
 .toast.show{transform:translateX(-50%) translateY(0)}
-
 .hdiv{height:1px;background:var(--rim);margin:14px 0}
 .gap8{height:8px}
 </style>
@@ -308,7 +176,7 @@ a{touch-action:manipulation;}
 
 <!-- HEADER -->
 <div class="hdr">
-  <div class="logo">T2 <b>Luzern</b></div>
+  <div class="logo">T1 <b>Aarau</b></div>
   <div class="hdr-pills">
     <span class="xpill xpill-a" id="b-sacs">0 Sacs</span>
     <span class="xpill xpill-g" id="b-stops">0 Stops</span>
@@ -317,18 +185,18 @@ a{touch-action:manipulation;}
 
 <!-- TABS -->
 <div class="nav">
-  <button class="ntab on" onclick="go('parse')">① Parse</button>
-  <button class="ntab"    onclick="go('tour')">② Tournée</button>
-  <button class="ntab"    onclick="go('sum')">③ Résumé</button>
-  <button class="ntab"    onclick="go('hist')">Histo</button>
+  <button class="ntab on"  onclick="go('parse')">① Parse</button>
+  <button class="ntab"     onclick="go('tour')">② Tournée</button>
+  <button class="ntab"     onclick="go('sum')">③ Résumé</button>
+  <button class="ntab"     onclick="go('hist')">Histo</button>
 </div>
 
-<!-- ══ ① PARSE ══ -->
+<!-- ══ PARSE ══ -->
 <div class="pg on" id="pg-parse">
 
   <div class="slbl">Coller le message WhatsApp</div>
   <textarea class="paste-area" id="paste" rows="6"
-    placeholder="TOUR Position N&#10;T2 Luzern 7&#10;T2 Luzern 13&#10;T2 Luzern 17&#10;..."
+    placeholder="TOUR Position N&#10;T1 Aarau 7&#10;T1 Aarau 13&#10;T1 Aarau 17&#10;..."
     oninput="onPasteInput()"></textarea>
 
   <div class="detect-box" id="dbox">
@@ -344,7 +212,7 @@ a{touch-action:manipulation;}
   <div class="hdiv"></div>
   <div class="slbl">Ajouter manuellement</div>
   <div class="madd-row">
-    <input class="num-in" id="mnum" type="number" min="1" max="43" placeholder="N°" inputmode="numeric"/>
+    <input class="num-in" id="mnum" type="number" min="1" max="49" placeholder="N°" inputmode="numeric"/>
     <button class="btn btn-s" style="flex:1" onclick="addManual()">+ Ajouter</button>
     <button class="btn btn-s" id="grid-tog" onclick="toggleGrid()">Grille</button>
   </div>
@@ -354,42 +222,27 @@ a{touch-action:manipulation;}
   <button class="btn btn-r btn-w" onclick="newTour()">🗑 Nouvelle tournée</button>
 </div>
 
-<!-- ══ ② TOURNÉE ══ -->
+<!-- ══ TOURNÉE ══ -->
 <div class="pg" id="pg-tour">
-
-  <!-- Bannière fin de tournée -->
-  <div class="tour-done-banner" id="done-banner">
-    <div>
-      <div class="tdb-txt">✅ Tous les stops sont faits !</div>
-      <div class="tdb-sub">Prêt à générer le résumé WhatsApp</div>
-    </div>
-    <button class="btn btn-g" onclick="go('sum')" style="flex-shrink:0">Résumé →</button>
-  </div>
-
   <div class="map-row">
-    <button class="btn btn-g" style="flex:1" onclick="mapsAll()">🗺 GPS Tournée</button>
-    <button class="btn btn-a" id="btn-suivant" onclick="suivant()">Suivant →</button>
+    <button class="btn btn-g" style="flex:1" onclick="mapsAll()">🗺 GPS Tournée complète</button>
+    <button class="btn btn-a" onclick="mapsNext()">Suivant →</button>
   </div>
-
   <div class="slbl" id="tour-lbl">Stops</div>
   <div class="rcards" id="rcards"></div>
 </div>
 
-<!-- ══ ③ RÉSUMÉ ══ -->
+<!-- ══ RÉSUMÉ ══ -->
 <div class="pg" id="pg-sum">
-
   <div class="sum-hero">
     <div class="sum-num" id="sum-total">0</div>
     <div class="sum-lbl">sacs récupérés</div>
   </div>
-
   <div class="slbl" id="sum-date"></div>
   <div class="wa-preview" id="wa-prev"></div>
-
   <button class="btn btn-g btn-w" onclick="copyWA()" style="height:56px;font-size:14px;margin-bottom:10px">
     📋 Copier pour WhatsApp
   </button>
-
   <div class="det-list" id="det-list"></div>
   <div class="hdiv"></div>
   <button class="btn btn-r btn-w" onclick="saveTour()">💾 Sauvegarder &amp; terminer</button>
@@ -408,7 +261,7 @@ a{touch-action:manipulation;}
 <!-- MODAL -->
 <div class="mbg" id="mbg">
   <div class="modal">
-    <div class="mo-num"  id="mo-num"></div>
+    <div class="mo-num" id="mo-num"></div>
     <div class="mo-name" id="mo-name"></div>
     <div class="mo-addr" id="mo-addr"></div>
     <div class="mo-note" id="mo-note"></div>
@@ -421,282 +274,276 @@ a{touch-action:manipulation;}
 <div class="toast" id="toast"></div>
 
 <script>
-/* ════════════════════════════════════
-   DONNÉES 43 STOPS
-════════════════════════════════════ */
+/* ══════════════════════════════════════════════
+   DONNÉES — 49 STOPS T1 AARAU (canton Argovie / Zurich)
+══════════════════════════════════════════════ */
 const STOPS=[
-  {id:1, n:"VETtrust AG",                         a:"Zürichstr. 16, 4665 Oftringen",             note:"Milch-/Briefkasten"},
-  {id:2, n:"Tierklinik Mittelland",               a:"Kieferstr. 2, 4665 Oftringen-Zofingen",      note:"Abends: Brief-/Milchkasten. Mittag: in Praxis"},
-  {id:3, n:"Gross & Kleintierpraxis Grünau",      a:"Hauptstr. 75, 6260 Reiden",                  note:"Eingang – Medikamentenbox unter Milchkasten"},
-  {id:4, n:"TRUVAG",                              a:"Leopoldstrasse 6, 6210 Sursee",              note:"Im Büro"},
-  {id:5, n:"PascalBucher",                        a:"Bahnhofstrasse 13A, 6285 Hitzkirch",         note:"Fenstersims rechts hinter dem Haus (rote Fassade)"},
-  {id:6, n:"KleintierpraxisEberli",               a:"Eichenweg 4, 6281 Hochdorf",                 note:"Brief-/Milchkasten"},
-  {id:7, n:"Kleintierpraxis Gerliswil AG",        a:"Haldenstr. 13, 6020 Emmenbrücke",           note:"Mit Schlüssel → Theke. Mittag: Wohnblock links, Praxis-Milchkasten"},
-  {id:8, n:"Tierarztpraxis Bühlmann Ruswil AG",   a:"Wolhuserstr. 12, 6017 Ruswil",               note:"Auf Mauer beim Briefkasten"},
-  {id:9, n:"Kleintierpraxis Isenegger GmbH",      a:"Hackenrüti 3, 6110 Wolhusen",               note:"Briefkasten links von Praxiswand (links Glasscheibe)"},
-  {id:10,n:"Kleintierpraxis Wydenhof",            a:"Alpenstr. 3, 6010 Kriens",                   note:"Milchkasten an Hausmauer links"},
-  {id:11,n:"Kleintierpraxis Horw",                a:"Gemeindehausplatz 12, 6048 Horw",            note:"Milchkasten – gilt Mittags + Abend"},
-  {id:12,n:"Tierklinik Obergrund AG",             a:"Arsenalstrasse 10, 6005 Luzern",             note:"Box vor Eingangstür"},
-  {id:13,n:"Kleintierpraxis Löwenplatz",          a:"Zürichstr. 14, 6004 Luzern",                note:"Passage links Waffenladen, 2. Tür Code 1997 – Proben auf Lavabo rechts"},
-  {id:14,n:"KleintierpraxisSchachenweid AG",      a:"Schachenweidstr. 46, 6030 Ebikon",           note:"Brief-/Milchkasten"},
-  {id:15,n:"H.Stadelmann",                        a:"Ringstr. 6, 6343 Rotkreuz",                  note:"In Türchen, rechts vor Haustüre"},
-  {id:16,n:"IVC Evidensia (LaborAmZugersee)",     a:"Rothusstr. 2, 6331 Hünenberg",              note:"Briefkästen hinter dem Haus"},
-  {id:17,n:"IVC Evidensia (ENNETSeeKLINIK)",      a:"Rothusstr. 2, 6331 Hünenberg",              note:"Brief-/Milchkasten"},
-  {id:18,n:"UrsHäfliger",                         a:"Bahnhofstr. 7, 5643 Sins",                   note:"In Truhe beim Gartensitzplatz"},
-  {id:19,n:"Grosstierpraxis Villiger GmbH",       a:"Bodenfeldstr. 10, 5643 Sins",                note:"Rampe → Parkplatz: Fensterbank-Kiste «Kurier»"},
-  {id:20,n:"KathrinRiner",                        a:"Dorfstr. 29, 8914 Aeugst am Albis",          note:"Milchfach Praxisbriefkasten – linke Hinterseite, überdachte Parkplätze"},
-  {id:21,n:"Urs Wetli",                           a:"Leigrüppenstr. 37, 8932 Mettmenstetten",    note:"Im Hauseingang"},
-  {id:22,n:"Exotenpraxis",                        a:"Sinserstrasse 120, 6330 Cham",               note:"Im Briefkasten"},
-  {id:23,n:"KleintierpraxismyVets GmbH",          a:"Knonauerstr. 54, 6330 Cham",                note:"Briefkasten Haupteingang"},
-  {id:24,n:"Kleintierpraxis Spillmann",           a:"Luzernerstr. 30, 6330 Cham",                note:"Briefkasten vor dem Eingang"},
-  {id:25,n:"zR-vets AG",                          a:"Marktgasse 12, 6340 Baar",                   note:"Abends: Milchkasten. Mittags ≥11:30, vor 12h: anrufen"},
-  {id:26,n:"Luzia Steiner",                       a:"Bahnmatt 27, 6340 Baar",                     note:"Brief-/Milchkasten"},
-  {id:27,n:"BofeldVET AG",                        a:"Bofeld 2, 6340 Baar",                        note:"Brief-/Milchkasten"},
-  {id:28,n:"VETtrust AG (Zug)",                   a:"Industriestr. 49, 6300 Zug",                 note:"Briefkasten hinten am Gebäude"},
-  {id:29,n:"Tierarztpraxis Zugerberg AG",         a:"Zugerstr. 193, 6314 Neuägeri",              note:"Milchkasten ganz rechts unten Hausende"},
-  {id:30,n:"Dunja Fenner",                        a:"Rainstr. 37, 6314 Unterägeri",              note:"Milchkasten rechts beim Eingang"},
-  {id:31,n:"MartinRohdewald",                     a:"Leimatt 10, 6317 Oberwil b. Zug",           note:"Brief-/Milchkasten"},
-  {id:32,n:"UrsAbbühl",                           a:"Gotthardstr. 39, 6414 Oberarth",             note:"Silbr. Milchkasten, blauer Diavet-Kleber rechts Praxiseingang"},
-  {id:33,n:"TierarztpraxisParkVets",              a:"Depotweg 22, 6410 Goldau",                   note:"Milchkasten Parkplatz / Styroporbox vor Tür"},
-  {id:34,n:"Tajana Kristovic",                    a:"Schmiedenstr. 27, 8840 Einsiedeln",          note:"Brief-/Milchkasten"},
-  {id:35,n:"KleintierpraxisStaub",                a:"Nordstrasse 6, 8840 Einsiedeln",             note:"Milchkasten rechts neben der Praxis"},
-  {id:36,n:"SwissVets – Nutztierpraxis am Etzel",a:"Kobibodenstr. 57, 8840 Einsiedeln",         note:"Geradeaus → rechts Abholrampe: grüne Box «SwissVets LABOR»"},
-  {id:37,n:"Marigin – Zentrum für Tiermedizin",  a:"Firststr. 31, 8835 Feusisberg",             note:"Milchkasten links Eingang, innerhalb Glastüre"},
-  {id:38,n:"Vet4pet GmbH",                        a:"Bahnhofplatz 8, 8853 Lachen SZ",            note:"Brief-/Milchkasten"},
-  {id:39,n:"KleintierpraxisrundumXund",           a:"Churerstr. 16, 8852 Altendorf",             note:"Brief-/Milchkasten"},
-  {id:40,n:"Kleintierpraxis Obersee GmbH",        a:"Zürcherstr. 29, 8852 Altendorf",            note:"Brief-/Milchkasten beim Hauseingang"},
-  {id:41,n:"Marigin AG Tierarztpraxis Pfäffikon", a:"Talstrasse 35, 8808 Pfäffikon SZ",          note:"Im Briefkasten"},
-  {id:42,n:"Insekterei GmbH",                     a:"Schwerzistrasse 34, 8807 Freienbach",       note:"Briefkasten beim alten Haupteingang"},
-  {id:43,n:"MartinaRusch",                        a:"Korporationsweg 10, 8832 Wollerau",         note:"Brief-/Milchkasten"},
+  {id:1,n:"Tierarztpraxis Gretzenbach AG",a:"Köllikerstr. 45, 5014 Gretzenbach",note:"Unter der Metallrampe im Kühlschrank. Rampe hinter dem Gebäude, zur Strasse abgewandte Seite"},
+  {id:2,n:"Tierklinik Aarau West AG",a:"Muhenstr. 56, 5036 Oberentfelden",note:"Kritischer Kunde – abends: draussen unter Rampe im Kühlschrank (RK), mittags Fahrer soll reinkommen"},
+  {id:3,n:"Haus-Tierarzt.ch",a:"Blumenweg 3, 5036 Oberentfelden",note:"Einfamilienhaus – Material an Haustürklinke gehängt"},
+  {id:4,n:"Tierarztpraxis im Schachen GmbH",a:"Schachenallee 29, 5000 Aarau",note:"Material hängt an der Türe oder in grauer Styroporkiste vor Eingang"},
+  {id:5,n:"Kleintierpraxis Telli",a:"Tellistrasse 70, 5000 Aarau",note:"Vor Praxiseingang unter Fenster im Brief-/Milchkasten"},
+  {id:6,n:"Vetstation Buchs",a:"Mitteldorfstr. 76, 5033 Buchs AG",note:"Abends: Brief-/Milchkasten. Mittags: in Praxis"},
+  {id:7,n:"FVH Michael A. Kull",a:"Milchgasse 14, 5703 Seon",note:"Hinter dem Haus im Praxis-Briefkasten"},
+  {id:8,n:"Pferdeklinik Niederlenz AG",a:"Hummelweg 10, 5702 Niederlenz",note:"Kühlschrank ums Eck bei kleinem Gebäudevorsprung, 50m links vom Eingang zur Reithalle. Auch Styroporbox prüfen"},
+  {id:9,n:"Nick Bäble",a:"Tannhübelstr. 14, 5212 Hausen b. Brugg",note:"In Korb vor der Türe"},
+  {id:10,n:"Kleintierpraxis TiM AG",a:"Dohlenzelgstrasse 10, 5210 Windisch",note:"Briefkasten beim Eingang"},
+  {id:11,n:"Kleintierpraxis Pabst & Theis GmbH",a:"Laurstrasse 7, 5200 Brugg AG",note:""},
+  {id:12,n:"Kleintierpraxis Vincenz AG",a:"Wasserfallenweg 4A, 5417 Untersiggenthal",note:"Bis Ende Oktober vor dem Eingang in blauer Kremationsbox"},
+  {id:13,n:"Kleintierpraxis im Ländli GmbH",a:"Ländliweg 4a, 5400 Baden",note:"Brief-/Milchkasten beim Eingang bei Nr. 4 (nicht 4a)"},
+  {id:14,n:"VETtrust AG (Wettingen)",a:"Dorfstr. 32, 5430 Wettingen",note:"Mittags in Praxis. Abends im Blechkasten links, wenn noch Licht in Praxis fragen (Di & Fr nach 20 Uhr)"},
+  {id:15,n:"Tierarztpraxis Aesch GmbH",a:"Aeschstr. 12, 5430 Wettingen",note:"Briefkasten (Diavet) links von Eingangstüre"},
+  {id:16,n:"E. Wilde-Steinmann",a:"Gartenweg 5, 5436 Würenlos",note:"Beim Eingang an Türfalle"},
+  {id:17,n:"Sana Vet GmbH (Killwangen)",a:"Rütihaldenstr. 4, 8956 Killwangen",note:"Milch-/Briefkasten / auf Fensterbrett bei Praxis-Wartezimmer, in Plastikbox (Idexx)"},
+  {id:18,n:"IVC Evidensia Schweiz AG",a:"Limmattalstr. 61, 8954 Geroldswil",note:"Im Brief-/Milchkasten oder in Tiefgarage"},
+  {id:19,n:"MeikoVet Kleintierpraxis Am Weg",a:"Grünaustrasse 20, 8953 Dietikon",note:"Proben im Milchkasten. Zugangscode: 3212 + Enter"},
+  {id:20,n:"Kleintierpraxis Ruge GmbH",a:"Bergstr. 35A, 8962 Bergdietikon",note:"Linke Hauswand (nicht mehr Briefkasten), links um Ecke andere Wandseite. Falls keine Proben: 078 641 57 93"},
+  {id:21,n:"A. Fettelschoss",a:"Wagistr. 14, 8952 Schlieren",note:"Silbriger Briefkasten vor Gebäude Wagistr. 14, «Proben für IDEXX Diavet Kurier», EVAX Logo"},
+  {id:22,n:"VETtrust AG (Schlieren)",a:"Wiesenstrasse 19, 8952 Schlieren",note:"Im Milchkasten"},
+  {id:23,n:"Max Bachmann",a:"Urdorferstr. 68, 8952 Schlieren",note:"Vor Praxiseingang"},
+  {id:24,n:"Tierarzt Limmattal",a:"Bahnhofstr. 80, 8902 Urdorf",note:"Milchkasten Haupteingang Mehrfamilienhaus. Linkerhand vom Gebäude, Weg entlang, Treppe hoch, dann rechts"},
+  {id:25,n:"Tierarztpraxis Leuthard (-Wüllner)",a:"Höhenweg 5a, 5444 Künten",note:"Direkt an der Strasse im Briefkasten (amerikanischer Briefkasten)"},
+  {id:26,n:"Kleintierzentrum Animedic AG",a:"Chörenmattstrasse 73, 8965 Berikon",note:"Wenn Praxis offen: Proben in Praxis abholen. Wenn zu: Blechkasten vor Praxis"},
+  {id:27,n:"Regula Keel",a:"Rosmattstr. 19a, 5621 Zufikon",note:"Im Milchkasten / Proben lose in Styroporbox"},
+  {id:28,n:"Matthias Kemper",a:"Zugerstr. 14, 8918 Unterlunkhofen",note:"Im Milch-/Briefkasten am Eingang"},
+  {id:29,n:"Grosstierpraxis Regio AG",a:"Caspar-Wolf-Weg 2, 5630 Muri AG",note:"Neben Haus auf Rampe"},
+  {id:30,n:"Tierarztpraxis BirmiVet AG",a:"Reppischtalstrasse 2a, 8903 Birmensdorf ZH",note:"Vor dem Praxiseingang, im Briefkasten (angeschrieben Depofach)"},
+  {id:31,n:"Sana Vet GmbH (Uitikon)",a:"Zürcherstr. 85, 8142 Uitikon",note:"Im Milchkasten des Praxisbriefkastens, links vom Praxiseingang unter dem Dach"},
+  {id:32,n:"Susi & Strolch",a:"Im Heumoos 8, 8906 Bonstetten",note:"Brief-/Milchkasten"},
+  {id:33,n:"Tierarztpraxis Ferenbach – R. Honegger",a:"Ferenbacherstr. 14, 8909 Zwillikon",note:"Briefkasten (der untere) gegenüber der Praxis am Bauernhaus"},
+  {id:34,n:"Tierklinik Dennler AG",a:"Poststr. 2, 8910 Affoltern am Albis",note:"Kritischer Kunde – im Briefkasten/Milchkasten"},
+  {id:35,n:"Marigin Tierarztpraxis Adliswil",a:"Zürichstr. 6, 8134 Adliswil",note:"Hintereingang, ums Haus herum, im Milchkasten, angeschrieben mit Marigin"},
+  {id:36,n:"Tierarzt Kilchberg GmbH",a:"Dorfstrasse 143, 8802 Kilchberg ZH",note:"Rechte Seite vom Eingang im Milchkasten"},
+  {id:37,n:"Exoticus Zentrum für Heim- und Zootiere",a:"Sihlquai 10, 8134 Adliswil",note:"Äussere und innere Eingangstüre, Probenmaterial zwischen beiden Türen im Briefkasten"},
+  {id:38,n:"Kleintierpraxis Leu AG",a:"Bahnhofstrasse 41, 8803 Rüschlikon",note:"Im Milchkasten"},
+  {id:39,n:"Silvia Stadler",a:"Wolfgrabenstr. 15f, 8135 Langnau am Albis",note:"Im Briefkasten mit der Anschrift S. Stadler"},
+  {id:40,n:"Marigin Tierarztpraxis Langnau a.A.",a:"Spinnereistr. 16, 8135 Langnau am Albis",note:"Milchkasten, links neben der Eingangstüre"},
+  {id:41,n:"Kleintierpraxis Herkules GmbH",a:"Bönirainstrasse 10, 8800 Thalwil",note:"Brief-/Milchkasten"},
+  {id:42,n:"E. Burri-Senn",a:"Kirchstr. 9, 8942 Oberrieden",note:"Labor-Briefkasten (mit Schlüssel), Südwestecke der Praxis bei der Palme, links gegen den Garageweg"},
+  {id:43,n:"Daniel Suppiger",a:"Einsiedlerstr. 400, 8810 Horgen",note:"Kritischer Kunde – Brief-/Milchkasten, falls keine Proben kurz in Praxis nachfragen"},
+  {id:44,n:"Adrienn Krasznai",a:"Seestrasse 194, 8810 Horgen",note:"Material im Praxisbriefkasten links neben Praxiseingang"},
+  {id:45,n:"Marigin – Tierarztpraxis (Au ZH)",a:"Unterortstrasse 75, 8804 Au ZH",note:"Im Milchkasten"},
+  {id:46,n:"Tierarztpraxis Waedivet GmbH",a:"Blumenstr. 12, 8820 Wädenswil",note:"Brief-/Milchkasten"},
+  {id:47,n:"Equimed",a:"Auerenstrasse 21, 8820 Wädenswil",note:"Brief-/Milchkasten"},
+  {id:48,n:"Tierarztpraxis Pet-Vet AG",a:"Zugerstr. 3, 8805 Richterswil",note:"Brief-/Milchkasten"},
+  {id:49,n:"Eva Weidmann",a:"Obermatt 2, 8805 Richterswil",note:"Milchfach des Briefkastens (beschriftet Proben Diavet) bei Hauseingang"}
 ];
-const SM = Object.fromEntries(STOPS.map(s=>[s.id,s]));
+const SM = Object.fromEntries(STOPS.map(s => [s.id, s]));
 
-/* ════════════════════════════════════
-   STATE
-════════════════════════════════════ */
+/* ══════════════════════════════════════════════
+   STATE  (persisté dans localStorage)
+   sel  = Set<id>
+   dat  = { [id]: {bags, gps, kp} }
+   done = Set<id>
+══════════════════════════════════════════════ */
 let sel  = new Set();
 let dat  = {};
 let done = new Set();
 let gridOpen = false;
 
-function D(id){ if(!dat[id]) dat[id]={bags:0,gps:0,kp:false}; return dat[id]; }
+function D(id) {
+  if (!dat[id]) dat[id] = {bags:0, gps:0, kp:false};
+  return dat[id];
+}
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════════
    INIT
-════════════════════════════════════ */
-function init(){
-  // Build stop grid
+══════════════════════════════════════════════ */
+function init() {
   const g = document.getElementById('sgrid');
-  STOPS.forEach(s=>{
+  STOPS.forEach(s => {
     const b = document.createElement('button');
-    b.className='sg'; b.id=`sg-${s.id}`; b.textContent=s.id;
-    b.onclick=()=>toggleSel(s.id);
+    b.className = 'sg';
+    b.id = `sg-${s.id}`;
+    b.textContent = s.id;
+    b.onclick = () => toggleSel(s.id);
     g.appendChild(b);
   });
   loadState();
   renderHist();
-
-  // FIX DOUBLE TAP ZOOM — empêche le zoom sur double tap
-  document.addEventListener('dblclick', function(e){
-    e.preventDefault();
-  }, {passive:false});
+  document.addEventListener('dblclick', e => e.preventDefault(), {passive:false});
 }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════════
    NAVIGATION
-════════════════════════════════════ */
-function go(name){
-  document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
-  document.querySelectorAll('.ntab').forEach(t=>t.classList.remove('on'));
+══════════════════════════════════════════════ */
+function go(name) {
+  document.querySelectorAll('.pg').forEach(p  => p.classList.remove('on'));
+  document.querySelectorAll('.ntab').forEach(t => t.classList.remove('on'));
   document.getElementById(`pg-${name}`).classList.add('on');
-  ['parse','tour','sum','hist'].forEach((x,i)=>{
-    if(x===name) document.querySelectorAll('.ntab')[i].classList.add('on');
-  });
-  if(name==='tour') renderTour();
-  if(name==='sum')  renderSum();
-  if(name==='hist') renderHist();
+  const tabs = ['parse','tour','sum','hist'];
+  document.querySelectorAll('.ntab')[tabs.indexOf(name)].classList.add('on');
+  if (name === 'tour') renderTour();
+  if (name === 'sum')  renderSum();
+  if (name === 'hist') renderHist();
 }
 
-/* ════════════════════════════════════
-   BOUTON "SUIVANT →"
-   — Si des stops restent : ouvre Maps sur le prochain stop
-   — Si tous les stops sont cochés : va au Résumé
-════════════════════════════════════ */
-function suivant(){
-  const stops   = sorted();
-  const pending = stops.filter(s=>!done.has(s.id));
-
-  if(pending.length === 0){
-    // Tous faits → aller au résumé
-    go('sum');
-    toast('✅ Tournée terminée ! Résumé prêt.');
-    return;
-  }
-
-  // Ouvre Maps sur le prochain stop non fait
-  const nxt = pending[0];
-  openGM(nxt.a);
-  toast(`🗺 Navigation vers stop #${nxt.id}`);
-}
-
-/* ════════════════════════════════════
-   PARSE
-════════════════════════════════════ */
-function onPasteInput(){
+/* ══════════════════════════════════════════════
+   PARSE — extraction numéros WhatsApp
+══════════════════════════════════════════════ */
+function onPasteInput() {
   const txt = document.getElementById('paste').value;
   const ids = parseWA(txt);
-  const box = document.getElementById('dbox');
-  if(!ids.length){ box.classList.remove('show'); return; }
+  const box  = document.getElementById('dbox');
+  const tags = document.getElementById('dtags');
+  if (!ids.length) { box.classList.remove('show'); return; }
   box.classList.add('show');
-  document.getElementById('dtags').innerHTML = ids.map(id=>`<span class="dtag">${id}</span>`).join('');
+  tags.innerHTML = ids.map(id => `<span class="dtag">${id}</span>`).join('');
 }
 
-function parseWA(txt){
+function parseWA(txt) {
   const found = new Set();
-  // Priorité 1 : "Luzern 7"
-  const r1 = /luzern\s+(\d+)/gi; let m;
-  while((m=r1.exec(txt))!==null){ const n=parseInt(m[1]); if(n>=1&&n<=43) found.add(n); }
-  // Priorité 2 : lignes = numéro seul
-  if(!found.size){
-    txt.split(/\n/).forEach(l=>{
-      const t=l.trim(), n=parseInt(t);
-      if(!isNaN(n)&&n>=1&&n<=43&&String(n)===t) found.add(n);
+  const r1 = /aarau\s+(\d+)/gi;
+  let m;
+  while ((m = r1.exec(txt)) !== null) {
+    const n = parseInt(m[1]);
+    if (n >= 1 && n <= 49) found.add(n);
+  }
+  if (!found.size) {
+    txt.split(/\n/).forEach(l => {
+      const t = l.trim(), n = parseInt(t);
+      if (!isNaN(n) && n >= 1 && n <= 49 && String(n) === t) found.add(n);
     });
   }
-  // Priorité 3 : n'importe quel 1–43
-  if(!found.size){
-    const r3=/\b([1-9]|[1-3]\d|4[0-3])\b/g;
-    while((m=r3.exec(txt))!==null){ const n=parseInt(m[1]); if(n>=1&&n<=43) found.add(n); }
+  if (!found.size) {
+    const r3 = /\b([1-9]|[1-4]\d)\b/g;
+    while ((m = r3.exec(txt)) !== null) {
+      const n = parseInt(m[1]);
+      if (n >= 1 && n <= 49) found.add(n);
+    }
   }
-  return [...found].sort((a,b)=>a-b);
+  return [...found].sort((a, b) => a - b);
 }
 
-function confirmParse(){
+function confirmParse() {
   const txt = document.getElementById('paste').value.trim();
-  if(!txt){ toast('Colle d\'abord un message'); return; }
+  if (!txt) { toast('Colle d\'abord un message'); return; }
   const ids = parseWA(txt);
-  if(!ids.length){ toast('Aucun stop détecté'); return; }
-  ids.forEach(id=>sel.add(id));
+  if (!ids.length) { toast('Aucun stop détecté'); return; }
+  ids.forEach(id => sel.add(id));
   syncGrid(); badge(); saveState();
   toast(`${ids.length} stop(s) ajouté(s) ✓`);
-  document.getElementById('paste').value='';
+  document.getElementById('paste').value = '';
   document.getElementById('dbox').classList.remove('show');
   go('tour');
 }
 
-function clearPaste(){
-  document.getElementById('paste').value='';
+function clearPaste() {
+  document.getElementById('paste').value = '';
   document.getElementById('dbox').classList.remove('show');
 }
 
-/* ════════════════════════════════════
-   SÉLECTION
-════════════════════════════════════ */
-function toggleSel(id){
+/* ══════════════════════════════════════════════
+   SÉLECTION MANUELLE
+══════════════════════════════════════════════ */
+function toggleSel(id) {
   sel.has(id) ? sel.delete(id) : sel.add(id);
   document.getElementById(`sg-${id}`).classList.toggle('on', sel.has(id));
   badge(); saveState();
 }
-function syncGrid(){
-  STOPS.forEach(s=>{
-    const el=document.getElementById(`sg-${s.id}`);
-    if(el) el.classList.toggle('on', sel.has(s.id));
+
+function syncGrid() {
+  STOPS.forEach(s => {
+    const el = document.getElementById(`sg-${s.id}`);
+    if (el) el.classList.toggle('on', sel.has(s.id));
   });
 }
-function addManual(){
-  const el=document.getElementById('mnum');
-  const n=parseInt(el.value);
-  if(!n||n<1||n>43){ toast('Numéro entre 1 et 43'); return; }
+
+function addManual() {
+  const el = document.getElementById('mnum');
+  const n  = parseInt(el.value);
+  if (!n || n < 1 || n > 49) { toast('Numéro entre 1 et 49'); return; }
   sel.add(n); syncGrid(); badge(); saveState();
-  el.value=''; toast(`Stop #${n} ajouté`);
+  el.value = '';
+  toast(`Stop #${n} ajouté`);
 }
-function toggleGrid(){
-  gridOpen=!gridOpen;
+
+function toggleGrid() {
+  gridOpen = !gridOpen;
   document.getElementById('sgrid').classList.toggle('open', gridOpen);
-  const btn=document.getElementById('grid-tog');
-  btn.style.background = gridOpen?'var(--g1)':'';
-  btn.style.color      = gridOpen?'var(--g)':'';
-  btn.style.borderColor= gridOpen?'var(--g2)':'';
-}
-function newTour(){
-  if(!confirm('Effacer toute la tournée en cours ?')) return;
-  sel.clear(); dat={}; done.clear();
-  syncGrid(); badge(); saveState();
-  toast('Nouvelle tournée prête');
-}
-function badge(){
-  document.getElementById('b-stops').textContent=`${sel.size} Stops`;
-  let t=0;
-  sel.forEach(id=>{ const d=dat[id]; if(d&&!d.kp) t+=(d.bags||0)+(d.gps||0); });
-  document.getElementById('b-sacs').textContent=`${t} Sacs`;
-}
-function sorted(){
-  return [...sel].sort((a,b)=>a-b).map(id=>SM[id]).filter(Boolean);
+  const btn = document.getElementById('grid-tog');
+  btn.style.background = gridOpen ? 'var(--g1)' : '';
+  btn.style.color      = gridOpen ? 'var(--g)'  : '';
+  btn.style.borderColor= gridOpen ? 'var(--g2)' : '';
 }
 
-/* ════════════════════════════════════
-   RENDER TOURNÉE
-════════════════════════════════════ */
-function renderTour(){
-  const stops   = sorted();
-  const pending = stops.filter(s=>!done.has(s.id));
-
-  document.getElementById('tour-lbl').textContent = `${stops.length} stop(s) aujourd'hui`;
-
-  // Bannière fin de tournée
-  const banner = document.getElementById('done-banner');
-  if(stops.length>0 && pending.length===0){
-    banner.classList.add('show');
-    // Changer le bouton Suivant en Résumé
-    const bs = document.getElementById('btn-suivant');
-    bs.textContent='→ Voir Résumé';
-    bs.className='btn btn-g';
-  } else {
-    banner.classList.remove('show');
-    const bs = document.getElementById('btn-suivant');
-    bs.textContent='Suivant →';
-    bs.className='btn btn-a';
-  }
-
-  const rc = document.getElementById('rcards');
-  if(!stops.length){
-    rc.innerHTML='<div class="empty-msg">Aucun stop.<br>← Retour à Parse.</div>';
+let _newTourPending=false,_newTourTimer;
+function newTour() {
+  if(!_newTourPending){
+    _newTourPending=true;
+    toast('⚠️ Appuyer encore pour confirmer');
+    _newTourTimer=setTimeout(()=>{_newTourPending=false;},3000);
     return;
   }
-  rc.innerHTML='';
-  const fp = stops.findIndex(s=>!done.has(s.id));
+  clearTimeout(_newTourTimer);_newTourPending=false;
+  sel.clear(); dat = {}; done.clear();
+  syncGrid(); badge(); saveState();
+  toast('✓ Nouvelle tournée prête');
+}
 
-  stops.forEach((s,i)=>{
-    const isDone = done.has(s.id);
-    const isCur  = i===fp;
-    const d      = D(s.id);
+function badge() {
+  document.getElementById('b-stops').textContent = `${sel.size} Stops`;
+  let t = 0;
+  sel.forEach(id => {
+    const d = dat[id];
+    if (d && !d.kp) t += (d.bags || 0) + (d.gps || 0);
+  });
+  document.getElementById('b-sacs').textContent = `${t} Sacs`;
+}
 
-    let cc='rcard';
-    if(isDone)          cc+=' is-done';
-    else if(isCur)      cc+=' is-cur';
-    if(!isDone&&d.kp)   cc+=' is-kp';
-    else if(!isDone&&(d.gps||0)>0) cc+=' is-gp';
+function sorted() {
+  return [...sel].sort((a, b) => a - b).map(id => SM[id]).filter(Boolean);
+}
 
-    // Status badge
-    let bh='';
-    if(d.kp) bh=`<div class="stbadge st-kp">KP</div>`;
-    else {
-      const tot=(d.bags||0)+(d.gps||0);
-      if(tot===0)                   bh=`<div class="stbadge st-z">—</div>`;
-      else if(d.bags>0&&d.gps>0)    bh=`<div class="stbadge st-gp">${d.bags}+${d.gps}GP</div>`;
-      else if(d.gps>0)              bh=`<div class="stbadge st-gp">${d.gps}GP</div>`;
-      else                          bh=`<div class="stbadge st-ok">${d.bags}</div>`;
+/* ══════════════════════════════════════════════
+   RENDER TOURNÉE
+══════════════════════════════════════════════ */
+function renderTour() {
+  const stops = sorted();
+  document.getElementById('tour-lbl').textContent = `${stops.length} stop(s) aujourd'hui`;
+  const rc = document.getElementById('rcards');
+  if (!stops.length) {
+    rc.innerHTML = '<div class="empty-msg">Aucun stop sélectionné.<br>← Va dans Parse.</div>';
+    return;
+  }
+  rc.innerHTML = '';
+  const fp = stops.findIndex(s => !done.has(s.id));
+
+  stops.forEach((s, i) => {
+    const isDone  = done.has(s.id);
+    const isCur   = i === fp;
+    const d       = D(s.id);
+
+    let cc = 'rcard';
+    if (isDone)           cc += ' is-done';
+    else if (isCur)       cc += ' is-cur';
+    if (!isDone && d.kp)  cc += ' is-kp';
+    else if (!isDone && (d.gps || 0) > 0) cc += ' is-gp';
+
+    let badge_html = '';
+    if (d.kp) {
+      badge_html = `<div class="stbadge st-kp">KP</div>`;
+    } else {
+      const tot = (d.bags || 0) + (d.gps || 0);
+      if (tot === 0)              badge_html = `<div class="stbadge st-z">—</div>`;
+      else if (d.bags > 0 && d.gps > 0) badge_html = `<div class="stbadge st-gp">${d.bags}+${d.gps}GP</div>`;
+      else if (d.gps > 0)        badge_html = `<div class="stbadge st-gp">${d.gps}GP</div>`;
+      else                        badge_html = `<div class="stbadge st-ok">${d.bags}</div>`;
     }
 
-    const np = s.note ? `<div class="rc-note">💡 ${s.note.length>58?s.note.slice(0,58)+'…':s.note}</div>` : '';
+    const np = s.note
+      ? `<div class="rc-note">💡 ${s.note.length > 58 ? s.note.slice(0, 58) + '…' : s.note}</div>`
+      : '';
 
-    let gpt='';
-    for(let g=0;g<(d.gps||0);g++)
-      gpt+=`<span class="gptag" onclick="rmGP(${s.id},event)">GP${(d.gps||0)>1?` ${g+1}`:''}</span>`;
+    let gptags = '';
+    for (let g = 0; g < (d.gps || 0); g++) {
+      gptags += `<span class="gptag" onclick="rmGP(${s.id},event)">GP${(d.gps || 0) > 1 ? ` ${g+1}` : ''}</span>`;
+    }
 
     const card = document.createElement('div');
-    card.className=cc; card.id=`rc-${s.id}`;
-    card.innerHTML=`
+    card.className = cc;
+    card.id = `rc-${s.id}`;
+    card.innerHTML = `
       <div class="rc-top">
         <button class="rc-gps" onclick="gmStop(${s.id})">
           <span class="rc-gps-num">${s.id}</span>
@@ -708,163 +555,173 @@ function renderTour(){
           ${np}
         </div>
         <div class="rc-right">
-          ${bh}
-          <div class="dring${isDone?' on':''}" onclick="toggleDone(${s.id})"></div>
+          ${badge_html}
+          <div class="dring${isDone ? ' on' : ''}" onclick="toggleDone(${s.id})"></div>
         </div>
       </div>
-      <div class="rc-entry${isDone?'':' open'}" id="ep-${s.id}">
+      <div class="rc-entry${isDone ? '' : ' open'}" id="ep-${s.id}">
         <button class="gps-row-btn" onclick="gmStop(${s.id})">🗺 Naviguer vers ce stop</button>
         <div class="ctr">
           <button class="cbtn" onclick="chgBag(${s.id},-1)">−</button>
-          <div class="cval${(d.bags||0)===0?' z':''}" id="bv-${s.id}">${d.bags||0}</div>
+          <div class="cval${(d.bags || 0) === 0 ? ' z' : ''}" id="bv-${s.id}">${d.bags || 0}</div>
           <button class="cbtn" onclick="chgBag(${s.id},1)">+</button>
         </div>
         <div class="sp-row">
-          <button class="spbtn sp-gp${(d.gps||0)>0?' lit':''}" onclick="addGP(${s.id})">+GP</button>
-          <button class="spbtn sp-kp${d.kp?' lit':''}" onclick="togKP(${s.id})">KP</button>
+          <button class="spbtn sp-gp${(d.gps || 0) > 0 ? ' lit' : ''}" onclick="addGP(${s.id})">+GP</button>
+          <button class="spbtn sp-kp${d.kp ? ' lit' : ''}" onclick="togKP(${s.id})">KP</button>
         </div>
-        ${gpt?`<div class="gp-tags">${gpt}</div>`:''}
+        ${gptags ? `<div class="gp-tags">${gptags}</div>` : ''}
       </div>
     `;
     rc.appendChild(card);
   });
 }
 
-/* ════════════════════════════════════
-   SAISIE
-════════════════════════════════════ */
-function chgBag(id,delta){
-  const d=D(id); if(d.kp) return;
-  d.bags=Math.max(0,(d.bags||0)+delta);
+/* ── SAISIE ── */
+function chgBag(id, delta) {
+  const d = D(id);
+  if (d.kp) return;
+  d.bags = Math.max(0, (d.bags || 0) + delta);
   saveState(); badge(); renderTour();
 }
-function addGP(id){
-  const d=D(id); if(d.kp) return;
-  d.gps=(d.gps||0)+1;
+function addGP(id) {
+  const d = D(id);
+  if (d.kp) return;
+  d.gps = (d.gps || 0) + 1;
   saveState(); badge(); renderTour();
 }
-function rmGP(id,e){
+function rmGP(id, e) {
   e.stopPropagation();
-  const d=D(id); if(d.gps>0) d.gps--;
+  const d = D(id);
+  if (d.gps > 0) d.gps--;
   saveState(); badge(); renderTour();
 }
-function togKP(id){
-  const d=D(id); d.kp=!d.kp;
-  if(d.kp){ d.bags=0; d.gps=0; }
+function togKP(id) {
+  const d = D(id);
+  d.kp = !d.kp;
+  if (d.kp) { d.bags = 0; d.gps = 0; }
   saveState(); badge(); renderTour();
 }
-function toggleDone(id){
+function toggleDone(id) {
   done.has(id) ? done.delete(id) : done.add(id);
   saveState(); badge(); renderTour();
 }
 
-/* ════════════════════════════════════
-   GPS — Google Maps (fix umlauts)
-════════════════════════════════════ */
-function fixAddr(a){
+/* ══════════════════════════════════════════════
+   GPS — Google Maps (fix caractères suisses)
+══════════════════════════════════════════════ */
+function fixAddr(a) {
   return a
     .replace(/ü/g,'ue').replace(/Ü/g,'Ue')
     .replace(/ä/g,'ae').replace(/Ä/g,'Ae')
     .replace(/ö/g,'oe').replace(/Ö/g,'Oe')
-    .replace(/[–—»«→]/g,'-');
+    .replace(/é/g,'e').replace(/è/g,'e').replace(/ê/g,'e')
+    .replace(/à/g,'a').replace(/â/g,'a')
+    .replace(/[–—»«→]/g, '-');
 }
-function openGM(addr){
+function openGM(addr) {
   window.open(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fixAddr(addr))}`);
 }
-function gmStop(id){
-  const s=SM[id]; if(!s) return;
+function gmStop(id) {
+  const s = SM[id];
+  if (!s) return;
   openGM(s.a);
   toast(`🗺 Stop #${id} — Google Maps…`);
 }
-function mapsAll(){
-  const stops=sorted().filter(s=>!done.has(s.id));
-  if(!stops.length){ toast('Tous les stops sont faits !'); return; }
-  if(stops.length===1){ openGM(stops[0].a); return; }
-  const dest=encodeURIComponent(fixAddr(stops[stops.length-1].a));
-  const wp=stops.slice(0,-1).map(s=>encodeURIComponent(fixAddr(s.a))).join('|');
+function mapsAll() {
+  const stops = sorted().filter(s => !done.has(s.id));
+  if (!stops.length) { toast('Tous les stops sont faits !'); return; }
+  if (stops.length === 1) { openGM(stops[0].a); return; }
+  const dest = encodeURIComponent(fixAddr(stops[stops.length - 1].a));
+  const wp   = stops.slice(0, -1).map(s => encodeURIComponent(fixAddr(s.a))).join('|');
   window.open(`https://www.google.com/maps/dir/?api=1&destination=${dest}&waypoints=${wp}&travelmode=driving`);
 }
+function mapsNext() {
+  const nxt = sorted().find(s => !done.has(s.id));
+  if (!nxt) { toast('Tous les stops sont faits !'); return; }
+  openGM(nxt.a);
+}
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════════
    MODAL INFO STOP
-════════════════════════════════════ */
-function openMo(id){
-  const s=SM[id];
+══════════════════════════════════════════════ */
+function openMo(id) {
+  const s = SM[id];
   document.getElementById('mo-num').textContent  = `#${s.id}`;
   document.getElementById('mo-name').textContent = s.n;
   document.getElementById('mo-addr').textContent = s.a;
-  document.getElementById('mo-note').textContent = s.note||'';
-  document.getElementById('mo-gps').onclick = ()=>openGM(s.a);
-  document.getElementById('mo-del').onclick = ()=>{
+  document.getElementById('mo-note').textContent = s.note || '';
+  document.getElementById('mo-gps').onclick = () => openGM(s.a);
+  document.getElementById('mo-del').onclick = () => {
     sel.delete(id); delete dat[id]; done.delete(id);
     syncGrid(); badge(); saveState(); closeMo(); renderTour();
     toast(`Stop #${id} supprimé`);
   };
   document.getElementById('mbg').classList.add('open');
 }
-function closeMo(){ document.getElementById('mbg').classList.remove('open'); }
-document.getElementById('mbg').addEventListener('click', e=>{ if(e.target.id==='mbg') closeMo(); });
+function closeMo() { document.getElementById('mbg').classList.remove('open'); }
+document.getElementById('mbg').addEventListener('click', e => { if (e.target.id === 'mbg') closeMo(); });
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════════
    FORMAT WHATSAPP
-   7/3        → 3 sacs normaux
+   7/3        → 3 sacs
    7/1gp/2    → 1 GP + 2 sacs
-   7/kp       → keine Probe
-   stop sans saisie → kp automatique
-════════════════════════════════════ */
-function waLine(s){
-  const d=dat[s.id]||{bags:0,gps:0,kp:false};
-  if(d.kp) return `${s.id}/kp`;
-  const b=d.bags||0, g=d.gps||0;
-  if(b===0&&g===0) return `${s.id}/kp`;
-  const p=[];
-  if(g>0) p.push(`${g}gp`);
-  if(b>0) p.push(`${b}`);
-  return `${s.id}/${p.join('/')}`;
+   7/kp       → keine Probe (aussi auto si rien saisi)
+══════════════════════════════════════════════ */
+function waLine(s) {
+  const d = dat[s.id] || {bags:0, gps:0, kp:false};
+  if (d.kp) return `${s.id}/kp`;
+  const b = d.bags || 0, g = d.gps || 0;
+  if (b === 0 && g === 0) return `${s.id}/kp`;
+  const parts = [];
+  if (g > 0) parts.push(`${g}gp`);
+  if (b > 0) parts.push(`${b}`);
+  return `${s.id}/${parts.join('/')}`;
 }
-function waText(){ return sorted().map(s=>waLine(s)).join('\n'); }
+function waText() { return sorted().map(s => waLine(s)).join('\n'); }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════════
    RÉSUMÉ
-════════════════════════════════════ */
-function renderSum(){
+══════════════════════════════════════════════ */
+function renderSum() {
   const stops = sorted();
   let total = 0;
-  stops.forEach(s=>{ const d=dat[s.id]||{}; if(!d.kp) total+=(d.bags||0)+(d.gps||0); });
+  stops.forEach(s => {
+    const d = dat[s.id] || {};
+    if (!d.kp) total += (d.bags || 0) + (d.gps || 0);
+  });
   document.getElementById('sum-total').textContent = total;
 
   const now = new Date();
   document.getElementById('sum-date').textContent =
-    now.toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    now.toLocaleDateString('fr-CH', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
 
-  // Prévisualisation WhatsApp colorée
   const wp = document.getElementById('wa-prev');
   wp.innerHTML = '';
-  if(!stops.length){ wp.textContent='(aucun stop)'; return; }
-  stops.forEach(s=>{
-    const d    = dat[s.id]||{};
+  if (!stops.length) { wp.textContent = '(aucun stop)'; return; }
+  stops.forEach(s => {
+    const d   = dat[s.id] || {};
     const line = waLine(s);
     const div  = document.createElement('div');
-    const isKP = d.kp||((!d.bags||d.bags===0)&&(!d.gps||d.gps===0));
-    div.className = isKP ? 'wa-k' : ((d.gps||0)>0 ? 'wa-g' : 'wa-n');
+    const isKP = d.kp || ((!d.bags || d.bags === 0) && (!d.gps || d.gps === 0));
+    div.className = isKP ? 'wa-k' : ((d.gps || 0) > 0 ? 'wa-g' : 'wa-n');
     div.textContent = line;
     wp.appendChild(div);
   });
 
-  // Détail par stop
   const dl = document.getElementById('det-list');
-  dl.innerHTML='';
-  stops.forEach(s=>{
-    const d    = dat[s.id]||{bags:0,gps:0,kp:false};
-    const isKP = d.kp||((!d.bags||d.bags===0)&&(!d.gps||d.gps===0));
-    let vt,vc;
-    if(isKP)                            { vt='KP';              vc='dv-k'; }
-    else if((d.gps||0)>0&&d.bags===0)  { vt=`${d.gps}GP`;      vc='dv-a'; }
-    else if((d.gps||0)>0)              { vt=`${d.bags}+${d.gps}GP`; vc='dv-a'; }
-    else                                { vt=d.bags;            vc='dv-g'; }
+  dl.innerHTML = '';
+  stops.forEach(s => {
+    const d = dat[s.id] || {bags:0, gps:0, kp:false};
+    const isKP = d.kp || ((!d.bags || d.bags === 0) && (!d.gps || d.gps === 0));
+    let vt, vc;
+    if (isKP)                              { vt = 'KP';              vc = 'dv-k'; }
+    else if ((d.gps||0) > 0 && d.bags===0){ vt = `${d.gps}GP`;      vc = 'dv-a'; }
+    else if ((d.gps||0) > 0)              { vt = `${d.bags}+${d.gps}GP`; vc = 'dv-a'; }
+    else                                   { vt = d.bags;            vc = 'dv-g'; }
     const row = document.createElement('div');
-    row.className='det-row';
-    row.innerHTML=`
+    row.className = 'det-row';
+    row.innerHTML = `
       <div class="dr-id">${s.id}</div>
       <div class="dr-name">${s.n}</div>
       <div class="dr-val ${vc}">${vt}</div>
@@ -873,103 +730,116 @@ function renderSum(){
   });
 }
 
-function copyWA(){
+function copyWA() {
   const txt = waText();
-  const fb = ()=>{
-    const ta=document.createElement('textarea');
-    ta.value=txt; ta.style.cssText='position:fixed;opacity:0;top:0;left:0';
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = txt; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
     document.body.appendChild(ta); ta.focus(); ta.select();
-    try{ document.execCommand('copy'); toast('✓ Copié !'); }
-    catch(e){ toast('Copie manuelle requise'); }
+    try { document.execCommand('copy'); toast('✓ Copié !'); }
+    catch (e) { toast('Copie manuelle requise'); }
     document.body.removeChild(ta);
   };
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(txt).then(()=>toast('✓ Copié pour WhatsApp !')).catch(fb);
-  } else { fb(); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt)
+      .then(() => toast('✓ Copié pour WhatsApp !'))
+      .catch(fallback);
+  } else { fallback(); }
 }
 
-/* ════════════════════════════════════
-   SAUVEGARDER & HISTORIQUE
-════════════════════════════════════ */
-function saveTour(){
-  const stops=sorted();
-  if(!stops.length){ toast('Rien à sauvegarder'); return; }
-  let total=0;
-  stops.forEach(s=>{ const d=dat[s.id]||{}; if(!d.kp) total+=(d.bags||0)+(d.gps||0); });
-  const rec={
+/* ══════════════════════════════════════════════
+   SAVE / HISTORY
+══════════════════════════════════════════════ */
+function saveTour() {
+  const stops = sorted();
+  if (!stops.length) { toast('Rien à sauvegarder'); return; }
+  let total = 0;
+  stops.forEach(s => { const d = dat[s.id]||{}; if (!d.kp) total += (d.bags||0)+(d.gps||0); });
+  const rec = {
     date: new Date().toISOString(),
-    wa:   waText(),
-    stops: stops.map(s=>({id:s.id,...(dat[s.id]||{})})),
+    wa: waText(),
+    stops: stops.map(s => ({id:s.id, ...(dat[s.id]||{})})),
     total
   };
-  const hist=JSON.parse(localStorage.getItem('t2hist')||'[]');
+  const hist = JSON.parse(localStorage.getItem('t1aarauhist') || '[]');
   hist.unshift(rec);
-  localStorage.setItem('t2hist', JSON.stringify(hist.slice(0,30)));
-  newTour();
+  localStorage.setItem('t1aarauhist', JSON.stringify(hist.slice(0, 30)));
+  sel.clear(); dat = {}; done.clear();
+  badge(); saveState();
   go('hist');
   toast('Tournée sauvegardée ✓');
 }
 
-function renderHist(){
-  const hist=JSON.parse(localStorage.getItem('t2hist')||'[]');
-  const el=document.getElementById('hist-list');
-  if(!hist.length){ el.innerHTML='<div class="empty-msg">Aucune tournée sauvegardée.</div>'; return; }
-  el.innerHTML='';
-  hist.forEach(h=>{
-    const d=new Date(h.date);
-    const ds=d.toLocaleDateString('fr-CH',{weekday:'short',day:'numeric',month:'short',year:'numeric'})
-             +' '+d.toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'});
-    const c=document.createElement('div');
-    c.className='hcard';
-    c.innerHTML=`
+function renderHist() {
+  const hist = JSON.parse(localStorage.getItem('t1aarauhist') || '[]');
+  const el = document.getElementById('hist-list');
+  if (!hist.length) {
+    el.innerHTML = '<div class="empty-msg">Aucune tournée sauvegardée.</div>';
+    return;
+  }
+  el.innerHTML = '';
+  hist.forEach(h => {
+    const d  = new Date(h.date);
+    const ds = d.toLocaleDateString('fr-CH', {weekday:'short', day:'numeric', month:'short', year:'numeric'})
+             + ' ' + d.toLocaleTimeString('fr-CH', {hour:'2-digit', minute:'2-digit'});
+    const c  = document.createElement('div');
+    c.className = 'hcard';
+    c.innerHTML = `
       <div class="hcard-date">${ds}</div>
       <div class="hcard-stats">
         <div class="hstat"><b>${h.total}</b> sacs</div>
         <div class="hstat"><b>${h.stops.length}</b> stops</div>
       </div>
-      <div class="hcard-wa">${(h.wa||'').replace(/\n/g,'<br>')}</div>
+      <div class="hcard-wa">${(h.wa || '').replace(/\n/g, '<br>')}</div>
     `;
     el.appendChild(c);
   });
 }
 
-function clearHist(){
-  if(!confirm('Effacer tout l\'historique ?')) return;
-  localStorage.removeItem('t2hist');
+let _chPend=false,_chTimer;
+function clearHist() {
+  if(!_chPend){_chPend=true;toast('⚠️ Appuyer encore pour effacer');_chTimer=setTimeout(()=>{_chPend=false;},3000);return;}
+  clearTimeout(_chTimer);_chPend=false;
+  localStorage.removeItem('t1aarauhist');
   renderHist();
+  toast('Historique effacé');
 }
 
-/* ════════════════════════════════════
-   PERSIST (localStorage)
-════════════════════════════════════ */
-function saveState(){
-  localStorage.setItem('t2state', JSON.stringify({
+/* ══════════════════════════════════════════════
+   PERSIST SESSION (auto-save)
+══════════════════════════════════════════════ */
+function saveState() {
+  localStorage.setItem('t1aaraustate', JSON.stringify({
     sel:  [...sel],
     dat,
     done: [...done]
   }));
 }
-function loadState(){
-  try{
-    const s=JSON.parse(localStorage.getItem('t2state')||'{}');
-    if(s.sel)  sel  = new Set(s.sel);
-    if(s.dat)  dat  = s.dat;
-    if(s.done) done = new Set(s.done);
-    syncGrid(); badge();
-  }catch(e){}
+
+function loadState() {
+  try {
+    const s = JSON.parse(localStorage.getItem('t1aaraustate') || '{}');
+    if (s.sel)  sel  = new Set(s.sel);
+    if (s.dat)  dat  = s.dat;
+    if (s.done) done = new Set(s.done);
+    syncGrid();
+    badge();
+  } catch(e) {}
 }
 
-/* ════════════════════════════════════
+/* ══════════════════════════════════════════════
    TOAST
-════════════════════════════════════ */
-let _tt;
-function toast(msg){
-  const el=document.getElementById('toast');
-  el.textContent=msg; el.classList.add('show');
-  clearTimeout(_tt); _tt=setTimeout(()=>el.classList.remove('show'),2500);
+══════════════════════════════════════════════ */
+let _toastTimer;
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(_toastTimer);
+  _toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
 }
 
-/* START */
+/* ── START ── */
 init();
 </script>
 </body>
